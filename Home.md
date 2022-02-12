@@ -2,7 +2,7 @@
 
 ## Database ERD
 
-![Database ERD](https://i.ibb.co/R6JgTLv/image.png)
+![Database ERD](https://ibb.co/QHZRJ97)
 
 ## Design Reference
 

@@ -6,4 +6,4 @@
 
 ## Design Reference
 
-![Design Reference](https://i.ibb.co/D8ggVX6/937538b0e3cc4a3e81b5120f1cc524b7.png)
+![Design Reference](https://i.ibb.co/fxrrCb3/Screenshot-from-2022-02-12-18-52-01.png)

@@ -2,8 +2,8 @@
 
 ## Database ERD
 
-![Database ERD](https://ibb.co/DMj1f3V)
+![Database ERD](https://i.ibb.co/R6JgTLv/image.png)
 
 ## Design Reference
 
-![Design Reference](https://ibb.co/LJhhkwq)
+![Design Reference](https://i.ibb.co/D8ggVX6/937538b0e3cc4a3e81b5120f1cc524b7.png)
